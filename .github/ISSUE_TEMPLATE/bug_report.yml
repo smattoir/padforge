@@ -1,0 +1,43 @@
+name: Bug Report / Signaler un bug
+description: Report a bug or unexpected behavior in PadForge.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: PadForge Version
+      placeholder: e.g. 0.2.0-beta.34
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Controller & Connection / Manette et connexion
+      placeholder: e.g. DualShock 4 V2 over Bluetooth, Xbox Series over USB-C
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Que s'est-il passé ?
+      placeholder: Describe the issue clearly, along with steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: conflict
+    attributes:
+      label: Other controller software running (optional)
+      placeholder: e.g. Steam Input, DS4Windows, reWASD, Razer Synapse, Flydigi Space Station...
+    validations:
+      required: false

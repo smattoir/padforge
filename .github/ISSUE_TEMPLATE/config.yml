@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Compatibility Matrix / Compatibilité
+    url: https://github.com/smattoir/padforge/blob/main/COMPATIBILITY.md
+    about: Check currently recognized controllers and software status.
+  - name: Public Roadmap / Feuille de route
+    url: https://github.com/smattoir/padforge/blob/main/ROADMAP.md
+    about: See upcoming milestones and planned features.

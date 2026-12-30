@@ -1,0 +1,40 @@
+name: Controller Compatibility Request / Demande de manette
+description: Request support or native features for a controller or charging dock.
+title: "[Controller]: "
+labels: ["compatibility"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Brand & Model / Marque et modèle
+      placeholder: e.g. Sony DualShock 3, 8BitDo Pro 2, GameSir Cyclone 2...
+    validations:
+      required: true
+  - type: checkboxes
+    id: connections
+    attributes:
+      label: Connection Modes / Modes de connexion
+      options:
+        - label: USB-C / Wired
+        - label: 2.4 GHz Dongle / Receiver
+        - label: Bluetooth
+  - type: input
+    id: vidpid
+    attributes:
+      label: Hardware ID (VID:PID) if known
+      placeholder: e.g. 054C:09CC (optional)
+    validations:
+      required: false
+  - type: textarea
+    id: features
+    attributes:
+      label: Features you care about most / Fonctions souhaitées
+      placeholder: e.g. Stick drift calibration, back paddles, gyro, trigger rumble, onboard profiles, LEDs...
+    validations:
+      required: false
+  - type: checkboxes
+    id: tester
+    attributes:
+      label: Testing availability
+      options:
+        - label: I own this hardware and am willing to help test it.

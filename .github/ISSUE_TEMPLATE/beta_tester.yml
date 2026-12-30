@@ -1,0 +1,35 @@
+name: Beta Tester Application / Devenir bêta-testeur
+description: Apply to help test PadForge on real controllers and games.
+title: "[Beta]: "
+labels: ["beta-tester"]
+body:
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Controllers & Docks you own / Vos manettes et docks
+      placeholder: List each model and how you connect it (USB, Bluetooth, 2.4 GHz dongle).
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+    validations:
+      required: true
+  - type: textarea
+    id: games
+    attributes:
+      label: Games & Launchers / Jeux et lanceurs utilisés
+      placeholder: e.g. Steam, Xbox App, Epic, Call of Duty, Rocket League, emulators...
+    validations:
+      required: false
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Beta acknowledgments
+      options:
+        - label: I understand early private beta builds are unsigned and for testing purposes.
+          required: true
